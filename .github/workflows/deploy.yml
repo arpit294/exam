@@ -32,4 +32,4 @@ jobs:
           source: "./*" # Change to "./dist/*" or "./build/*" if using a build framework
           target: "/var/www/my-static-site"
           rm: true # Cleans old files in the target directory before copying new ones
-Use code with caution.
+
